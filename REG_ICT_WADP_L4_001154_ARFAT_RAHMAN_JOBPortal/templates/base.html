@@ -1,0 +1,667 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ARAFAT JOBPORTAL</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background:
+          radial-gradient(
+            ellipse at top left,
+            rgba(59, 130, 246, 0.08) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at top right,
+            rgba(16, 185, 129, 0.08) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at bottom left,
+            rgba(139, 92, 246, 0.06) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at bottom right,
+            rgba(236, 72, 153, 0.06) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at center,
+            rgba(99, 102, 241, 0.05) 0%,
+            transparent 50%
+          ),
+          linear-gradient(
+            135deg,
+            #f8fafc 0%,
+            #f1f5f9 25%,
+            #e2e8f0 50%,
+            #f1f5f9 75%,
+            #f8fafc 100%
+          );
+        background-attachment: fixed;
+        background-size:
+          100vw 100vh,
+          80vw 80vh,
+          60vw 60vh,
+          40vw 40vh,
+          20vw 20vh,
+          100vw 100vh;
+      }
+
+      .premium-gradient {
+        background: linear-gradient(
+          135deg,
+          #1e40af 0%,
+          #3b82f6 25%,
+          #6366f1 50%,
+          #8b5cf6 75%,
+          #a855f7 100%
+        );
+      }
+      .gold-gradient {
+        background: linear-gradient(
+          135deg,
+          #f59e0b 0%,
+          #f97316 25%,
+          #ea580c 50%,
+          #dc2626 75%,
+          #b91c1c 100%
+        );
+      }
+      .ocean-gradient {
+        background: linear-gradient(
+          135deg,
+          #0ea5e9 0%,
+          #0284c7 25%,
+          #0369a1 50%,
+          #075985 75%,
+          #0c4a6e 100%
+        );
+      }
+      .sunset-gradient {
+        background: linear-gradient(
+          135deg,
+          #f97316 0%,
+          #ea580c 25%,
+          #dc2626 50%,
+          #b91c1c 75%,
+          #991b1b 100%
+        );
+      }
+      .aurora-gradient {
+        background: linear-gradient(
+          135deg,
+          #14b8a6 0%,
+          #10b981 25%,
+          #059669 50%,
+          #047857 75%,
+          #065f46 100%
+        );
+      }
+      .cosmic-gradient {
+        background: linear-gradient(
+          135deg,
+          #6366f1 0%,
+          #8b5cf6 20%,
+          #a855f7 40%,
+          #c084fc 60%,
+          #d8b4fe 80%,
+          #e9d5ff 100%
+        );
+      }
+      .emerald-gradient {
+        background: linear-gradient(
+          135deg,
+          #10b981 0%,
+          #059669 25%,
+          #047857 50%,
+          #065f46 75%,
+          #064e3b 100%
+        );
+      }
+
+      .text-gradient-gold {
+        background: linear-gradient(
+          135deg,
+          #f59e0b 0%,
+          #f97316 25%,
+          #ea580c 50%,
+          #dc2626 75%,
+          #b91c1c 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(255, 215, 0, 0.4));
+      }
+      .text-gradient-ocean {
+        background: linear-gradient(
+          135deg,
+          #0ea5e9 0%,
+          #0284c7 30%,
+          #0369a1 60%,
+          #075985 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(102, 126, 234, 0.4));
+      }
+      .text-gradient-sunset {
+        background: linear-gradient(
+          135deg,
+          #f97316 0%,
+          #ea580c 25%,
+          #dc2626 50%,
+          #b91c1c 75%,
+          #991b1b 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(255, 107, 107, 0.4));
+      }
+      .text-gradient-aurora {
+        background: linear-gradient(
+          135deg,
+          #14b8a6 0%,
+          #10b981 30%,
+          #059669 60%,
+          #047857 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(168, 237, 234, 0.4));
+      }
+      .text-gradient-cosmic {
+        background: linear-gradient(
+          135deg,
+          #6366f1 0%,
+          #8b5cf6 25%,
+          #a855f7 50%,
+          #c084fc 75%,
+          #d8b4fe 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(102, 126, 234, 0.4));
+      }
+      .text-gradient-emerald {
+        background: linear-gradient(
+          135deg,
+          #10b981 0%,
+          #059669 50%,
+          #047857 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(3px 3px 6px rgba(17, 153, 142, 0.4));
+      }
+
+      .card-hover:hover {
+        transform: translateY(-12px) scale(1.03) rotateX(3deg);
+        box-shadow:
+          0 35px 70px rgba(0, 0, 0, 0.25),
+          0 15px 35px rgba(0, 0, 0, 0.15),
+          inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .glass-morphism {
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        background: linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.1),
+          rgba(255, 255, 255, 0.05)
+        );
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        box-shadow:
+          0 25px 50px rgba(0, 0, 0, 0.1),
+          inset 0 1px 0 rgba(255, 255, 255, 0.3),
+          inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+      }
+
+      .premium-shadow {
+        box-shadow:
+          0 35px 70px rgba(0, 0, 0, 0.15),
+          0 15px 35px rgba(0, 0, 0, 0.1),
+          0 5px 15px rgba(0, 0, 0, 0.08),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2),
+          inset 0 -1px 0 rgba(0, 0, 0, 0.05);
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        25% {
+          transform: translateY(-8px) rotate(0.5deg);
+        }
+        50% {
+          transform: translateY(-15px) rotate(0deg);
+        }
+        75% {
+          transform: translateY(-8px) rotate(-0.5deg);
+        }
+      }
+
+      @keyframes glow {
+        0%,
+        100% {
+          box-shadow:
+            0 0 30px rgba(255, 215, 0, 0.4),
+            0 0 60px rgba(255, 215, 0, 0.2),
+            0 0 90px rgba(255, 215, 0, 0.1);
+        }
+        50% {
+          box-shadow:
+            0 0 50px rgba(255, 215, 0, 0.8),
+            0 0 80px rgba(255, 215, 0, 0.4),
+            0 0 120px rgba(255, 215, 0, 0.2);
+        }
+      }
+
+      @keyframes shimmer {
+        0% {
+          background-position: -200% center;
+        }
+        100% {
+          background-position: 200% center;
+        }
+      }
+
+      @keyframes pulse-glow {
+        0%,
+        100% {
+          filter: drop-shadow(0 0 15px rgba(102, 126, 234, 0.5));
+        }
+        50% {
+          filter: drop-shadow(0 0 30px rgba(102, 126, 234, 0.8));
+        }
+      }
+
+      .float-animation {
+        animation: float 8s ease-in-out infinite;
+      }
+      .glow-animation {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .pulse-glow-animation {
+        animation: pulse-glow 2.5s ease-in-out infinite;
+      }
+
+      .nav-link-premium {
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .nav-link-premium::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: -100%;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(
+          90deg,
+          #f59e0b,
+          #dc2626,
+          #3b82f6,
+          #10b981,
+          #8b5cf6
+        );
+        background-size: 200% 100%;
+        transition: left 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        animation: shimmer 2s infinite;
+      }
+
+      .nav-link-premium:hover::before {
+        left: 0;
+      }
+      .nav-link-premium:hover {
+        transform: translateY(-2px);
+        color: #667eea !important;
+        text-shadow: 0 2px 15px rgba(102, 126, 234, 0.4);
+      }
+
+      ::-webkit-scrollbar {
+        width: 14px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+        border-radius: 10px;
+        margin: 10px 0;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(
+          135deg,
+          #3b82f6 0%,
+          #6366f1 50%,
+          #8b5cf6 100%
+        );
+        border-radius: 10px;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.2);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(
+          135deg,
+          #8b5cf6 0%,
+          #6366f1 50%,
+          #3b82f6 100%
+        );
+      }
+
+      .btn-premium {
+        position: relative;
+        overflow: hidden;
+        transform-style: preserve-3d;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .btn-premium::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .btn-premium:hover::before {
+        left: 100%;
+      }
+
+      .btn-premium::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        transition: all 0.6s ease;
+      }
+
+      .btn-premium:hover::after {
+        width: 300px;
+        height: 300px;
+      }
+    </style>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const profileIcon = document.querySelector('[data-icon="profile"]');
+        if (profileIcon) {
+          const userType = '{{ user.user_type }}';
+          let html = '<i class="fas fa-user-circle text-lg group-hover:scale-125 transition-transform duration-300 group-hover:text-blue-600"></i>';
+          
+          if (userType === 'RECRUITER') {
+            {% if user.recruiterprofile and user.recruiterprofile.profile_image and user.recruiterprofile.profile_image.name %}
+            html = '<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-white premium-shadow group-hover:scale-110 transition-all duration-300"><img src="{{ user.recruiterprofile.profile_image.url }}" alt="Profile" class="w-full h-full object-cover"/></div>';
+            {% endif %}
+          } else if (userType === 'JOBSEEKER') {
+            {% if user.jobseekerprofile and user.jobseekerprofile.profile_image and user.jobseekerprofile.profile_image.name %}
+            html = '<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-white premium-shadow group-hover:scale-110 transition-all duration-300"><img src="{{ user.jobseekerprofile.profile_image.url }}" alt="Profile" class="w-full h-full object-cover"/></div>';
+            {% endif %}
+          }
+          profileIcon.innerHTML = html;
+        }
+      });
+    </script>
+  <body class="text-gray-900 min-h-screen">
+    <!-- Premium Navigation -->
+    <nav class="glass-morphism sticky top-0 z-50 border-b border-white/20">
+      <div class="max-w-7xl mx-auto px-8 py-5">
+        <div class="flex justify-between items-center">
+          <a href="{% url 'home' %}" class="flex items-center space-x-3 group">
+            <div
+              class="w-12 h-12 gold-gradient rounded-2xl flex items-center justify-center shadow-2xl group-hover:scale-110 transition-all duration-300"
+            >
+              <i class="fas fa-briefcase text-white text-xl"></i>
+            </div>
+            <span
+              class="text-3xl font-bold text-gradient-gold group-hover:scale-105 transition-all duration-300"
+              >ARAFAT JOBPORTAL</span
+            >
+          </a>
+
+          <!-- Navigation Links -->
+          <div class="flex items-center space-x-10">
+            {% if user.is_authenticated %}
+            <a
+              href="{% url 'dashboard' %}"
+              class="flex items-center space-x-3 text-gray-700 hover:text-transparent hover:bg-gradient-to-r hover:from-purple-600 hover:to-pink-600 hover:bg-clip-text font-semibold transition-all duration-300 group"
+            >
+              <i
+                class="fas fa-tachometer-alt text-lg group-hover:scale-125 transition-transform duration-300 group-hover:text-purple-600"
+              ></i>
+              <span>Dashboard</span>
+            </a>
+
+            <a
+              href="{% url 'profile' %}"
+              class="flex items-center space-x-3 text-gray-700 hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-cyan-600 hover:bg-clip-text font-semibold transition-all duration-300 group"
+              data-profile
+            >
+              <span data-icon="profile"></span>
+              <span>{{ user.first_name|default:user.username }}</span>
+            </a>
+
+            <a
+              href="{% url 'logout' %}"
+              class="sunset-gradient text-white px-6 py-3 rounded-2xl font-semibold premium-shadow hover:scale-105 transition-all duration-300"
+            >
+              <i class="fas fa-sign-out-alt mr-2"></i>Logout
+            </a>
+            {% else %}
+            <a
+              href="{% url 'home' %}"
+              class="text-gray-700 hover:text-transparent hover:bg-gradient-to-r hover:from-green-600 hover:to-emerald-600 hover:bg-clip-text font-semibold transition-all duration-300"
+            >
+              <i class="fas fa-home mr-2"></i>Home
+            </a>
+            <a
+              href="{% url 'login' %}"
+              class="text-gray-700 hover:text-transparent hover:bg-gradient-to-r hover:from-indigo-600 hover:to-purple-600 hover:bg-clip-text font-semibold transition-all duration-300"
+            >
+              <i class="fas fa-sign-in-alt mr-2"></i>Login
+            </a>
+            <a
+              href="{% url 'register' %}"
+              class="ocean-gradient text-white px-8 py-3 rounded-2xl font-semibold premium-shadow hover:scale-105 transition-all duration-300"
+            >
+              <i class="fas fa-user-plus mr-2"></i>Register
+            </a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    {% if messages %}
+    <div class="max-w-7xl mx-auto px-8 pt-8">
+      {% for message in messages %}
+      <div
+        class="mb-6 p-6 rounded-3xl border-l-8 glass-morphism premium-shadow {% if message.tags == 'success' %}border-emerald-400 bg-gradient-to-r from-emerald-50 to-green-50 text-emerald-800{% elif message.tags == 'error' %}border-red-400 bg-gradient-to-r from-red-50 to-pink-50 text-red-800{% elif message.tags == 'warning' %}border-amber-400 bg-gradient-to-r from-amber-50 to-yellow-50 text-amber-800{% else %}border-blue-400 bg-gradient-to-r from-blue-50 to-cyan-50 text-blue-800{% endif %}"
+      >
+        <div class="flex items-center space-x-4">
+          <div
+            class="{% if message.tags == 'success' %}bg-emerald-500{% elif message.tags == 'error' %}bg-red-500{% elif message.tags == 'warning' %}bg-amber-500{% else %}bg-blue-500{% endif %} p-3 rounded-xl"
+          >
+            <i
+              class="{% if message.tags == 'success' %}fas fa-check-circle{% elif message.tags == 'error' %}fas fa-exclamation-circle{% elif message.tags == 'warning' %}fas fa-exclamation-triangle{% else %}fas fa-info-circle{% endif %} text-white text-xl"
+            ></i>
+          </div>
+          <div class="flex-1">
+            <p class="font-semibold text-lg">{{ message }}</p>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- Premium Footer -->
+    <footer class="premium-gradient text-white mt-24 relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"
+      ></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+          <div class="col-span-2">
+            <div class="flex items-center space-x-4 mb-6">
+              <div
+                class="w-16 h-16 bg-white/20 rounded-3xl flex items-center justify-center backdrop-blur-lg premium-shadow"
+              >
+                <i class="fas fa-briefcase text-white text-2xl"></i>
+              </div>
+              <span class="text-4xl font-bold text-white drop-shadow-lg"
+                >ARAFAT JOBPORTAL</span
+              >
+            </div>
+            <p class="text-white/90 mb-8 max-w-lg text-lg leading-relaxed">
+              Connecting top talent with amazing opportunities. Your career
+              journey starts here with our premium platform.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-14 h-14 glass-morphism rounded-2xl flex items-center justify-center hover:scale-110 hover:bg-white/20 transition-all duration-300"
+              >
+                <i class="fab fa-linkedin text-white text-xl"></i>
+              </a>
+              <a
+                href="#"
+                class="w-14 h-14 glass-morphism rounded-2xl flex items-center justify-center hover:scale-110 hover:bg-white/20 transition-all duration-300"
+              >
+                <i class="fab fa-twitter text-white text-xl"></i>
+              </a>
+              <a
+                href="#"
+                class="w-14 h-14 glass-morphism rounded-2xl flex items-center justify-center hover:scale-110 hover:bg-white/20 transition-all duration-300"
+              >
+                <i class="fab fa-github text-white text-xl"></i>
+              </a>
+              <a
+                href="#"
+                class="w-14 h-14 glass-morphism rounded-2xl flex items-center justify-center hover:scale-110 hover:bg-white/20 transition-all duration-300"
+              >
+                <i class="fab fa-instagram text-white text-xl"></i>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-white font-bold mb-6 text-xl">For Job Seekers</h3>
+            <ul class="space-y-4 text-white/80">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-search mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Browse Jobs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-lightbulb mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Career Advice</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-file-alt mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Resume Builder</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white font-bold mb-6 text-xl">For Employers</h3>
+            <ul class="space-y-4 text-white/80">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-plus mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Post Jobs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-users mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Find Talent</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-all duration-300 flex items-center group"
+                  ><i
+                    class="fas fa-chart-bar mr-3 group-hover:scale-110 transition-transform"
+                  ></i
+                  >Analytics</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-white/20 mt-12 pt-8 text-center">
+          <p class="text-white/90 text-lg">
+            &copy; 2026 ARAFAT JOBPORTAL - Connecting Talent with Opportunity
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
